@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/mechanical.css">
+    <title>Document</title>
+</head>
+<body>
+    
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-brand">Dr. [Your Name]</a>
+            <ul class="navbar-nav">
+                <li><a href="../index.html" class="nav-link">Home</a></li>
+                <li><a href="../about.html" class="nav-link">About</a></li>
+                <li><a href="../research.html" class="nav-link">Research</a></li>
+                <li><a href="./courses.html" class="nav-link active">Teaching</a></li>
+                <li><a href="../cv.html" class="nav-link">CV</a></li>
+                <li><a href="../students.html" class="nav-link">Students</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="breadcrumb">
+        <div class="breadcrumb-container">
+            <ul class="breadcrumb-list">
+                <li><a href="../index.html">Home</a></li>
+                <li>/</li>
+                <li><a href="./courses.html">Teaching</a></li>
+                <li>/</li>
+                <li>Mechanical Systems</li>
+            </ul>
+        </div>
+    </div>
+
+    <section class="page-header">
+        <div class="page-header-content">
+            <div class="course-code">MECH 301 - Fall 2026</div>
+            <h1>Mechanical Systems</h1>
+            <p>Introduction to mechanical systems analysis, stress analysis, material properties, and structural design principles.</p>
+            <div class="course-meta">
+                <div class="course-meta-item">
+                    <span>Instructor: Dr. [Your Name]</span>
+                </div>
+                <div class="course-meta-item">
+                    <span>Schedule: Mon/Wed 10:00-11:30 AM</span>
+                </div>
+                <div class="course-meta-item">
+                    <span>Room: Engineering Building 204</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <section class="section">
+            <h2 class="section-title">Course Information</h2>
+            
+            <div class="course-info">
+                <h3>Course Description</h3>
+                <p>
+                    This course provides an introduction to the analysis and design of mechanical systems. 
+                    Students will learn fundamental concepts in stress analysis, material behavior, and 
+                    structural design. Topics include thin-walled pressure vessels, beam theory, torsion, 
+                    and failure criteria.
+                </p>
+
+                <div class="info-grid">
+                    <div class="info-item">
+                        <strong>Credits</strong>
+                        <span>3 Credit Hours</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Prerequisites</strong>
+                        <span>MECH 201, MATH 202</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Office Hours</strong>
+                        <span>Tue/Thu 2:00-3:30 PM</span>
+                    </div>
+                    <div class="info-item">
+                        <strong>Textbook</strong>
+                        <span>Content coming soon</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Course Topics</h2>
+            <div class="course-info">
+                <ul style="margin-left: 1.5rem; color: #495057;">
+                    <li style="margin-bottom: 0.5rem;">Introduction to stress and strain</li>
+                    <li style="margin-bottom: 0.5rem;">Axial loading and deformation</li>
+                    <li style="margin-bottom: 0.5rem;">Torsion of circular shafts</li>
+                    <li style="margin-bottom: 0.5rem;">Bending of beams</li>
+                    <li style="margin-bottom: 0.5rem;">Thin-walled pressure vessels (see interactive example below)</li>
+                    <li style="margin-bottom: 0.5rem;">Combined loading and failure theories</li>
+                    <li style="margin-bottom: 0.5rem;">Buckling and stability</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2 class="section-title">Interactive Learning Tools</h2>
+            
+            <div class="interactive-section">
+                <span class="interactive-badge">INTERACTIVE</span>
+                <h3 class="interactive-title">Thin-Walled Pressure Vessel Stress Calculator</h3>
+                <p class="interactive-description">
+                    This interactive tool demonstrates the fundamental concepts of stress analysis in 
+                    thin-walled pressure vessels. Adjust the parameters using the sliders to see how 
+                    internal pressure, vessel radius, and wall thickness affect the hoop and longitudinal 
+                    stresses. This visualization helps understand why pressure vessels are designed with 
+                    specific thickness-to-radius ratios for safety.
+                </p>
+
+                <div class="formula-box">
+                    <strong>Theory and Formulas:</strong>
+                    <div class="formula">Hoop Stress (Circumferential): σ<sub>h</sub> = (p × r) / t</div>
+                    <div class="formula">Longitudinal Stress (Axial): σ<sub>l</sub> = (p × r) / (2 × t)</div>
+                    <div style="margin-top: 0.75rem; color: #856404;">
+                        Note: Hoop stress is always twice the longitudinal stress, making it the critical design factor.
+                    </div>
+                </div>
+
+                <div class="calculator">
+                    <div class="calculator-grid">
+                        <div class="controls-panel">
+                            <h4 class="results-title">Input Parameters</h4>
+                            
+                            <div class="control-group">
+                                <label class="control-label">Internal Pressure (p)</label>
+                                <div class="slider-container">
+                                    <input type="range" id="pressure" class="slider" 
+                                           min="0.5" max="10" step="0.1" value="5">
+                                    <span class="value-display">
+                                        <span id="pressure-value">5.0</span> MPa
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="control-group">
+                                <label class="control-label">Vessel Radius (r)</label>
+                                <div class="slider-container">
+                                    <input type="range" id="radius" class="slider" 
+                                           min="50" max="500" step="5" value="200">
+                                    <span class="value-display">
+                                        <span id="radius-value">200</span> mm
+                                    </span>
+                                </div>
+                            </div>
+
+                            <div class="control-group">
+                                <label class="control-label">Wall Thickness (t)</label>
+                                <div class="slider-container">
+                                    <input type="range" id="thickness" class="slider" 
+                                           min="1" max="20" step="0.5" value="5">
+                                    <span class="value-display">
+                                        <span id="thickness-value">5.0</span> mm
+                                    </span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="results-panel">
+                            <h4 class="results-title">Calculated Stresses</h4>
+                            
+                            <div class="result-item">
+                                <span class="result-label">Hoop Stress (σ<sub>h</sub>)</span>
+                                <span class="result-value" id="hoop-stress">200.0 MPa</span>
+                            </div>
+
+                            <div class="result-item">
+                                <span class="result-label">Longitudinal Stress (σ<sub>l</sub>)</span>
+                                <span class="result-value" id="long-stress">100.0 MPa</span>
+                            </div>
+
+                            <div class="result-item">
+                                <span class="result-label">Stress Ratio (σ<sub>h</sub> / σ<sub>l</sub>)</span>
+                                <span class="result-value" id="stress-ratio">2.0</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chart-section">
+                        <h4 class="chart-title">Stress Comparison Visualization</h4>
+                        <div class="chart-container">
+                            <canvas id="stressChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Dr. [Your Name]. Powered by Hugo Academic Theme.</p>
+    </footer>
+</body>
+<script src="../js/script.js"></script>
+</html>
